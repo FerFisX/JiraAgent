@@ -5,7 +5,7 @@ import requests
 import json
 from jira_tools import move_task, create_task # Importamos las funciones que ya hiciste
 
-TELEGRAM_TOKEN = "8926929501:AAF-KZXVd3_B4ni-Eb26OPZ1LxIqLwhUhaM"
+TELEGRAM_TOKEN = "xd"
 bot = telebot.TeleBot(TELEGRAM_TOKEN)
 
 # Clientes de AWS (asegúrate de tener tus credenciales de AWS configuradas en tu PC)
